@@ -71,3 +71,8 @@ just infra-down
 ```
 
 Memory: `uv run python scripts/create_memory.py` prints a `MEMORY_ID` for `.env` and `infra/variables.tf`.
+
+
+## Author
+
+Built by [Krish Parekh](https://krishparekhdev.com), AI Engineer, Melbourne.
